@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  
+}
+h2{font-size: 42px;
+    line-height: 50.4px;
+    vertical-align: baseline;
+    color: #050754;
+background-color: RGBA(0, 0, 0, 0);
+font-family: "Poppins", sans-serif;;
+text-align: start;
+padding: 0px 0px 10px;
+font-weight: 600;
+padding: 0px 213px 0px;
+margin-top: 30px;
+
+}
+
+.flex-container{
+    display: flex;
+    gap: 60px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+font-size: 14px;
+line-height: 23.8px;
+margin: 0px 221.6px;
+padding: 27px 0px;
+word-spacing: 0px;
+vertical-align: baseline;
+color: RGB(102, 102, 102);
+
+}
+.flex-item{ 
+background-color:RGBA(0, 0, 0, 0);
+font-weight: 500px;
+text-decoration: rgb(102, 102, 102);
+text-transform: none;
+text-align: start;
+}
+.flex-item img
+{color: RGB(102, 102, 102);
+    width: 100%;
+    font-weight: 500px;
+    height: 22rem;
+    margin-bottom: 10px;
+ 
+
+}
+.flex-item h3
+{
+font-weight: 700px;
+line-height: 28px;
+padding: 0px 0px 10px;
+text-align: left;
+text-decoration: rgb(0, 14, 84);
+text-indent: 0px;
+font-size: 20px;
+font-kerning:auto;
+}
+.flex-item p{
+    font-weight: 500px;
+    font-stretch: 100%;
+    text-transform: none;
+}
+/*.flex-item a{
+    color: RGB(38, 54, 78);
+    background-color: #FFFFFF;
+    font-size: 16px;
+line-height: 27.2px;
+font-weight: 500px;
+padding: 4.8px 0px;
+text-transform: none;
+text-decoration: rgb(38, 54, 78);
+text-indent: 0px;
+text-decoration: none;
+margin: 50px 0px;
+}*/
+.learnMore{
+    border-bottom: 1px solid black;
+    display: inline;
+    padding: 3px;
+    /* color: black; */
+}
+.flex-item a{
+    text-decoration: none;
+    color: black;
+}

@@ -1,0 +1,51 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+
+}
+
+
+.my-card{
+    padding: 50px 220px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.my-card h1{
+    color: #050754;
+    font-weight: 600;
+    font-size: 42px ;
+    margin-bottom: 50px;
+}
+.card-parent{
+    display: flex;
+    gap: 60px;
+}
+.card-items img{
+    width: 100%;
+    filter: grayscale();
+}
+.card-items h3{
+    color: #000E54;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 25px 0px;
+}
+#img-2{
+    width: 103%;
+}
+.card-items p{
+    font-size: 14px;
+    color: #666666;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+.card-items a{
+    font-size: 16px;
+    font-weight: 500;
+    color: #26364E;
+    text-decoration: none;
+    border-bottom: 2px solid #26364E;
+    padding-bottom: 8px;
+    
+}
